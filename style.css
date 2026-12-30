@@ -1,0 +1,29 @@
+:root{--ink:#201a42;--paper:#fff8fc;--pink:#ffe3f3;--sun:#ffc93c;--soft:#5a5479;--display:"Luckiest Guy",Impact,sans-serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.65 Nunito,"Segoe UI",sans-serif}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.05;margin:0 0 .5em;text-wrap:balance}
+h1{font-size:clamp(3rem,8vw,5.5rem)}h2{font-size:clamp(2rem,4.5vw,3rem)}h3{font-size:1.4rem}
+p{margin:0 0 1em;max-width:36rem}a{color:inherit}img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+nav{display:flex;justify-content:space-between;align-items:center;padding-block:14px}
+nav img{height:64px;width:auto}nav a{font-weight:800}
+.btn{display:inline-block;font:1.3rem var(--display);text-decoration:none;background:var(--sun);border:3px solid var(--ink);border-radius:14px;padding:12px 26px 9px;box-shadow:0 4px 0 var(--ink)}
+.btn:active{transform:translateY(4px);box-shadow:none}
+.shot{width:100%;border-radius:18px}
+section{padding-block:clamp(48px,8vw,100px)}
+.hero{padding-block:24px 0}.hero .shot{aspect-ratio:16/8;object-fit:cover}
+.intro{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px 48px;margin-top:36px}
+.intro h1,.intro p{margin:0}.intro h1{max-width:11ch}.intro div{max-width:25rem}.intro .btn{margin-top:20px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:40px;align-items:center}
+.maps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:32px;margin-top:32px}
+.maps img{aspect-ratio:16/10;object-fit:cover}.maps figure{margin:0}figcaption{margin-top:10px;color:var(--soft)}
+figcaption b{display:block;color:var(--ink);font:1.3rem var(--display)}
+.band{background:var(--pink)}
+dl{margin:0;border-top:2px solid var(--ink)}
+dl div{display:grid;grid-template-columns:9rem 1fr;gap:16px;padding-block:12px;border-bottom:1px solid #d9d0e6}
+dt{font-weight:800}dd{margin:0;color:var(--soft)}
+footer{border-top:2px solid var(--ink);padding-block:24px;font-size:.9rem}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:40px}
+.cols .btn{margin-top:8px}.cols ul{list-style:none;padding:16px 0 0;margin:24px 0 0;border-top:2px solid var(--ink);font-size:.95rem}
+.cols li{margin-bottom:8px}
